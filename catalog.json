@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 178,
-  "updatedAt": "2026-11-30T01:03:20Z",
+  "revision": 179,
+  "updatedAt": "2026-11-30T21:51:10Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-11-28T19:35:12.000Z",
+      "checkedAt": "2026-11-30T21:51:10Z",
       "outcome": "success",
-      "summary": "Added two live rolling paid 2027 internships: PDT Partners systems engineering and Charles River Associates cyber forensics."
+      "summary": "Verified four new paid 2027 undergraduate research opportunities with official application links, future deadlines, eligibility and compensation; checked catalog duplicates."
     },
     {
       "id": "spreadsheet",
@@ -24761,6 +24761,162 @@
         "Submit by February 1"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "ualbany-cnse-surp-2027",
+      "title": "UAlbany CNSE Summer Undergraduate Research Program 2027",
+      "organization": "University at Albany College of Nanotechnology, Science, and Engineering",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "AI",
+        "Machine learning",
+        "Computer science",
+        "Research",
+        "Paid",
+        "Albany"
+      ],
+      "url": "https://albany.jotform.com/262584221136857",
+      "sourceUrl": "https://www.albany.edu/cnse/summer-undergraduate-research-program",
+      "summary": "Ten-week in-person faculty-mentored research program with computer science, AI, machine learning, software and blockchain interests. Paid placements are competitive; applicants can decline volunteer or credit-only participation.",
+      "eligibility": "Currently enrolled undergraduate at UAlbany or another college; cannot graduate before the June 2, 2027 start. Citizenship does not determine fellowship eligibility.",
+      "reward": "$6,400 stipend for selected paid participants; travel, lodging and meals are at the student's expense.",
+      "value": 4,
+      "effort": 8,
+      "deadlineDate": "2026-12-31",
+      "deadlineAt": "",
+      "sourceDeadline": "Applications for 2027 SURP are due December 31, 2026.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "UAlbany official program page, university career listing and live university-hosted application checked November 30, 2026. University career listing confirms $6,400 paid track; paid selection is not guaranteed.",
+      "checkedOn": "2026-11-30",
+      "suggestedTasks": [
+        "Choose computer science or AI research interests in the application",
+        "Prepare resume, transcript and 250-word interest statement",
+        "Apply by December 31 and select paid placement only if desired"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "buck-summer-scholars-2027",
+      "title": "Buck Summer Scholars Program 2027",
+      "organization": "Buck Institute for Research on Aging",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Computational research",
+        "Biology",
+        "Research",
+        "Stipend",
+        "Housing",
+        "California"
+      ],
+      "url": "https://buckinstitute.applytojob.com/apply/B7TgO206it/Summer-Scholar-Internship-Program-2027",
+      "sourceUrl": "https://www.buckinstitute.org/education-training/undergraduate-postbacc/",
+      "summary": "Ten-week mentored research placement in the biology of aging, with some projects open to students with computational research experience. Housing and travel support accompany the stipend.",
+      "eligibility": "Undergraduate enrolled at a U.S. college, including 2028 graduates; GPA at least 2.0 and some biological or computational research experience. Must be eligible for stipend payment; international students need qualifying CPT.",
+      "reward": "$4,000–$5,000 stipend, housing at Sonoma State University and travel support.",
+      "value": 4,
+      "effort": 12,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "2027-02-01T20:00:00Z",
+      "sourceDeadline": "February 1, 2027 at noon PST.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Buck Institute's official 2027 program details and live JazzHR application checked November 30, 2026.",
+      "checkedOn": "2026-11-30",
+      "suggestedTasks": [
+        "Review 2027 labs for computational projects",
+        "Prepare CV, personal and scientific statements",
+        "Ask a recommender and submit by February 1"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "brown-ai-computational-creativity-reu-2027",
+      "title": "Brown AI for Computational Creativity REU 2027",
+      "organization": "Brown University Computer Science",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "AI",
+        "Computational creativity",
+        "Computer science",
+        "Research",
+        "Stipend",
+        "Providence"
+      ],
+      "url": "https://etap.nsf.gov/award/8340/opportunity/12253",
+      "sourceUrl": "https://aireu.cs.brown.edu/",
+      "summary": "Nine-week residential research program on generative models, AI for games, creative tools and related computer science topics. Applicants must submit both the NSF ETAP and Leadership Alliance SR-EIP applications.",
+      "eligibility": "U.S. citizen or permanent resident enrolled in an undergraduate degree; introductory CS plus calculus, linear algebra and probability expected. May 2028 graduation fits.",
+      "reward": "$6,300 stipend with campus housing and travel to Brown covered.",
+      "value": 5,
+      "effort": 12,
+      "deadlineDate": "2027-02-03",
+      "deadlineAt": "",
+      "sourceDeadline": "Both applications due February 3, 2027.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Brown CS official 2027 REU page checked November 30, 2026; both application portals linked there.",
+      "checkedOn": "2026-11-30",
+      "suggestedTasks": [
+        "Prepare research statement and recommendations",
+        "Apply through NSF ETAP and Leadership Alliance SR-EIP",
+        "Complete both by February 3"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "illinois-digital-agriculture-reu-2027",
+      "title": "Illinois Center for Digital Agriculture REU 2027",
+      "organization": "University of Illinois Urbana-Champaign Center for Digital Agriculture",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "AI",
+        "Machine learning",
+        "Computer vision",
+        "Research",
+        "Stipend",
+        "Urbana"
+      ],
+      "url": "https://etap.nsf.gov/award/3268/opportunity/12266",
+      "sourceUrl": "https://digitalag.illinois.edu/education/reu-program/",
+      "summary": "Ten-week on-site research program applying AI, data science, robotics and computer vision to agricultural problems. Includes an AI foundry course and hackathon.",
+      "eligibility": "U.S. citizen or permanent resident, at least 18 by program start, enrolled in CS, engineering or a related undergraduate degree. No minimum GPA; students from outside Illinois receive priority.",
+      "reward": "$7,000 stipend, arranged housing, one meal per day and round-trip travel support.",
+      "value": 5,
+      "effort": 8,
+      "deadlineDate": "2027-02-14",
+      "deadlineAt": "2027-02-15T04:59:00Z",
+      "sourceDeadline": "February 14, 2027 at 11:59 PM ET.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Illinois Center for Digital Agriculture official 2027 REU page and linked NSF ETAP application checked November 30, 2026.",
+      "checkedOn": "2026-11-30",
+      "suggestedTasks": [
+        "Select AI or computer vision research interests",
+        "Prepare resume, transcript and references",
+        "Apply through NSF ETAP by February 14"
+      ],
+      "stream": "internships"
     }
   ]
 }
