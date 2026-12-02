@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 180,
-  "updatedAt": "2026-12-01T18:20:54Z",
+  "revision": 181,
+  "updatedAt": "2026-12-02T21:57:43Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-11-30T21:51:10Z",
+      "checkedAt": "2026-12-02T21:57:43Z",
       "outcome": "success",
-      "summary": "Verified four new paid 2027 undergraduate research opportunities with official application links, future deadlines, eligibility and compensation; checked catalog duplicates."
+      "summary": "Verified three new paid computer science research programs with official 2027 deadlines, application links and eligibility."
     },
     {
       "id": "spreadsheet",
@@ -24956,6 +24956,123 @@
         "Publish the game and submit its link by December 18"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "columbia-iicd-srp-2027",
+      "title": "Columbia Irving Institute for Cancer Dynamics Summer Research Program 2027",
+      "organization": "Columbia University Irving Institute for Cancer Dynamics",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Computer science",
+        "Data science",
+        "Bioinformatics",
+        "Research",
+        "Stipend",
+        "New York"
+      ],
+      "url": "https://fs25.formsite.com/cancerdynamics/SRP_ApplicationPortal/index",
+      "sourceUrl": "https://cancerdynamics.columbia.edu/summer-research-internship",
+      "summary": "Ten-week in-person research program combining computer science, statistics and cancer research. Students work with an institute mentor and attend research and career events.",
+      "eligibility": "Undergraduate returning to college in fall 2027; CS and data science majors welcome; Columbia and Barnard students ineligible. U.S. citizens, permanent residents, or international students with qualifying OPT/CPT work authorization may apply.",
+      "reward": "$8,000 stipend and up to $300 in commuting reimbursement; housing is not provided.",
+      "value": 4,
+      "effort": 10,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "2027-02-02T04:59:00Z",
+      "sourceDeadline": "February 1, 2027 at 11:59 PM Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Columbia 2027 program page and live Columbia-branded Formsite application checked December 2, 2026. Two recommendations required by deadline.",
+      "checkedOn": "2026-12-02",
+      "suggestedTasks": [
+        "Choose three potential faculty mentors",
+        "Prepare one-page CV, transcript and cover letter",
+        "Request two STEM recommendations and apply by February 1"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "tennessee-quantum-algorithms-optimization-reu-2027",
+      "title": "Tennessee Quantum Algorithms and Optimization REU 2027",
+      "organization": "University of Tennessee, Knoxville",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Quantum computing",
+        "Optimization",
+        "Python",
+        "Research",
+        "Stipend",
+        "Knoxville"
+      ],
+      "url": "https://etap.nsf.gov/award/8526/opportunity/12023",
+      "sourceUrl": "https://tickle.utk.edu/ise/research/research-experience-for-undergraduates/",
+      "summary": "Ten-week faculty-mentored research program on quantum algorithms and combinatorial optimization, including Python-based computational projects. Students rank project preferences when applying.",
+      "eligibility": "U.S. citizen or permanent resident currently enrolled in CS, math, physics, engineering or a related undergraduate degree; cannot graduate by August 2027. GPA at least 3.0, linear algebra, physics and Python are preferred.",
+      "reward": "$7,000 stipend, on-campus housing and limited travel support.",
+      "value": 5,
+      "effort": 8,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "",
+      "sourceDeadline": "University's tentative 2027 timeline lists February 1 for applications.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official University of Tennessee REU page checked December 2, 2026; 2027 timeline is marked tentative. Official page links to NSF ETAP application.",
+      "checkedOn": "2026-12-02",
+      "suggestedTasks": [
+        "Review 2027 quantum optimization projects",
+        "Prepare resume, transcript and research interests",
+        "Apply through NSF ETAP by February 1"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "alabama-trustworthy-ai-security-reu-2027",
+      "title": "Alabama Trustworthy AI and Security REU 2027",
+      "organization": "University of Alabama Graduate School",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "AI",
+        "Cybersecurity",
+        "Cryptography",
+        "Research",
+        "Stipend",
+        "Tuscaloosa"
+      ],
+      "url": "https://etap.nsf.gov/award/8499/opportunity/11958",
+      "sourceUrl": "https://graduate.ua.edu/academics/summer-research-programs-for-undergraduate-students/trustworthy-ai/",
+      "summary": "Ten-week residential research experience developing secure AI, applied cryptography and machine learning for intelligent transportation systems. Includes mentoring, workshops and a research poster.",
+      "eligibility": "U.S. citizen, national or permanent resident enrolled in CS, engineering or a related undergraduate program; sophomore, junior or non-graduating senior; GPA at least 3.25.",
+      "reward": "$7,000 stipend, free housing, partial campus meal plan and travel/meal allowance.",
+      "value": 5,
+      "effort": 8,
+      "deadlineDate": "2027-02-10",
+      "deadlineAt": "",
+      "sourceDeadline": "February 10, 2027.",
+      "confidence": "Date only",
+      "opensOn": "2026-12-01",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official University of Alabama 2027 program and Trustworthy AI track pages checked December 2, 2026. Track-specific citizenship and GPA rules control eligibility; official track links to NSF ETAP.",
+      "checkedOn": "2026-12-02",
+      "suggestedTasks": [
+        "Prepare statement of purpose and resume",
+        "Request two recommendation letters",
+        "Apply through NSF ETAP by February 10"
+      ],
+      "stream": "internships"
     }
   ]
 }
