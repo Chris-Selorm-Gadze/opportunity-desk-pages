@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 181,
-  "updatedAt": "2026-12-02T21:57:43Z",
+  "revision": 182,
+  "updatedAt": "2026-12-03T16:00:11Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-02T21:57:43Z",
+      "checkedAt": "2026-12-03T16:00:11Z",
       "outcome": "success",
-      "summary": "Verified three new paid computer science research programs with official 2027 deadlines, application links and eligibility."
+      "summary": "Verified and added two paid 2027 computing research programs: Illinois secure quantum networks and UT Austin TACC cyberinfrastructure."
     },
     {
       "id": "spreadsheet",
@@ -25071,6 +25071,86 @@
         "Prepare statement of purpose and resume",
         "Request two recommendation letters",
         "Apply through NSF ETAP by February 10"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "illinois-quantum-secure-networks-reu-2027",
+      "title": "Illinois Quantum REU: Secure and Reliable Networks — Summer 2027",
+      "organization": "University of Illinois Urbana-Champaign",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Computer science",
+        "Quantum networks",
+        "Security",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://my.ece.illinois.edu/submit/go.asp?id=2064",
+      "sourceUrl": "https://dacesresearch.org/quantumreu/apply.html",
+      "summary": "Ten-week residential research program on secure communications, quantum coding, and distributed consensus. No prior quantum coursework is required.",
+      "eligibility": "Undergraduates in computer science, ECE, physics, mathematics, or related fields; enrolled in spring 2027 and not graduating before August 2027; U.S. citizen or permanent resident. Programming, algorithms, math, circuits, signals, or physics preparation recommended.",
+      "reward": "$7,000 stipend for 10 weeks, plus covered campus housing and travel; occasional meals.",
+      "value": 5,
+      "effort": 6,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "2027-02-02T05:59:00Z",
+      "sourceDeadline": "February 1, 2027, 11:59 p.m. CST (Illinois ECE program page).",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official program page and Illinois ECE application login both identify the 2027 cohort; application is open. Citizenship and enrollment conditions confirmed on the application page.",
+      "checkedOn": "2026-12-03",
+      "suggestedTasks": [
+        "Confirm U.S. citizenship or permanent residence",
+        "Prepare transcript, personal statement and one recommendation",
+        "Apply by February 1, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "ut-austin-tacc-cyberinfrastructure-reu-2027",
+      "title": "TACC Cyberinfrastructure Research for Societal Advancement REU — Summer 2027",
+      "organization": "Texas Advanced Computing Center, University of Texas at Austin",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "High-performance computing",
+        "Artificial intelligence",
+        "Data science",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/7610/opportunity/12113",
+      "sourceUrl": "https://tacc.utexas.edu/education/undergraduates-graduates/reu/",
+      "summary": "Nine-week research experience in advanced computing, AI, data-intensive science and visualization at UT Austin's Texas Advanced Computing Center.",
+      "eligibility": "Undergraduate in good standing at a U.S. college or university, age 18+ at program start; U.S. citizen or permanent resident for NSF-funded places. A possible extra place for another status depends on separate funding.",
+      "reward": "$6,300 stipend, campus housing, $700 meal card and arranged travel; selected participants may receive conference travel grants.",
+      "value": 5,
+      "effort": 6,
+      "deadlineDate": "2027-04-01",
+      "deadlineAt": "2027-04-02T03:59:00Z",
+      "sourceDeadline": "April 1, 2027, 11:59 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official TACC 2027 page links directly to this NSF ETAP opportunity. Two references required, including one college or university faculty member.",
+      "checkedOn": "2026-12-03",
+      "suggestedTasks": [
+        "Create an NSF ETAP account",
+        "Draft personal statement and request two references",
+        "Apply by April 1, 2027"
       ],
       "stream": "internships"
     }
