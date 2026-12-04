@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 182,
-  "updatedAt": "2026-12-03T16:00:11Z",
+  "revision": 183,
+  "updatedAt": "2026-12-04T18:32:53Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-01T18:20:54Z",
+      "checkedAt": "2026-12-04T18:32:53Z",
       "outcome": "success",
-      "summary": "Verified one new high-value Meta cash-prize game development competition; checked official rules, mandatory MHCP membership, deadline and catalog duplicates."
+      "summary": "Verified and added three new cash-prize trading and crypto developer challenges with official live pages and deadlines."
     },
     {
       "id": "travel",
@@ -25153,6 +25153,122 @@
         "Apply by April 1, 2027"
       ],
       "stream": "internships"
+    },
+    {
+      "id": "traders-at-mit-competition-2027",
+      "title": "Traders@MIT 19th Annual Trading Competition — Spring 2027",
+      "organization": "Traders@MIT",
+      "category": "Finance & bounties",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Trading",
+        "Quant finance",
+        "Cash prizes",
+        "United States",
+        "On-site",
+        "Spring 2027"
+      ],
+      "url": "https://traders.mit.edu/competition.html",
+      "sourceUrl": "https://traders.mit.edu/competition.html",
+      "summary": "Two-day intercollegiate competition at MIT with individual trading cases and recruiting opportunities with sponsor firms. Housing and meals are provided during the event.",
+      "eligibility": "College students from universities across the United States; competition is individual. The organizer does not state a graduation-year or citizenship restriction on its 2027 page.",
+      "reward": "$20,000+ total prize pool; housing, breakfast and lunch provided. Travel support not stated.",
+      "value": 5,
+      "effort": 4,
+      "deadlineDate": "2026-12-06",
+      "deadlineAt": "2026-12-07T04:59:00Z",
+      "sourceDeadline": "December 6, 2026 at 11:59 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Spring 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Traders@MIT competition page says Spring 2027 applications are open and links to the application form; its prize is a total pool, not a guaranteed individual payment.",
+      "checkedOn": "2026-12-04",
+      "suggestedTasks": [
+        "Open the Apply Now form and prepare your trading interest statement",
+        "Apply by December 6, 2026"
+      ],
+      "stream": "trading"
+    },
+    {
+      "id": "solana-perps-prediction-markets-hackathon-2026",
+      "title": "Solana Perps and Prediction Markets Hackathon — December 2026",
+      "organization": "Solana Foundation",
+      "category": "Innovation challenges",
+      "levels": [
+        "All levels"
+      ],
+      "tags": [
+        "Crypto",
+        "Trading",
+        "Hackathon",
+        "Cash prizes",
+        "Remote",
+        "December 2026"
+      ],
+      "url": "https://hackathons.solana.com/hackathons/perps-and-prediction-markets",
+      "sourceUrl": "https://hackathons.solana.com/hackathons/perps-and-prediction-markets",
+      "summary": "Build a working Solana product for perpetuals or prediction markets, such as a trading terminal, risk dashboard, bot, or market tool. New features on existing projects qualify if the hackathon work is clear.",
+      "eligibility": "Individuals or teams; one submission per team. Submit work built during the hackathon with at least one GitHub, live-demo, or video link; no student-year requirement stated.",
+      "reward": "$50,000 Solana Foundation main-track prize pool across six places ($9,900 first). Separate $1,000 sponsor bounty is an investment in the winning project, not a cash grant.",
+      "value": 5,
+      "effort": 12,
+      "deadlineDate": "2026-12-08",
+      "deadlineAt": "2026-12-08T21:00:00Z",
+      "sourceDeadline": "December 8, 2026 at 4:00 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "December 2026",
+      "sourceState": "Application",
+      "sourceNote": "Official Solana Foundation hackathon page confirms live status, closing time, prize breakdown, submission rules, and direct Submit Project action. The sponsor bounty is explicitly investment, not cash.",
+      "checkedOn": "2026-12-04",
+      "suggestedTasks": [
+        "Register on the Solana hackathon page",
+        "Build and demo a focused trading or prediction-market tool",
+        "Submit by December 8, 2026 at 4 p.m. ET"
+      ],
+      "stream": "trading"
+    },
+    {
+      "id": "coingecko-long-tail-trading-track-2026",
+      "title": "CoinGecko Long Tail: Trading & Financial Markets Track",
+      "organization": "CoinGecko API and Superteam Earn",
+      "category": "Finance & bounties",
+      "levels": [
+        "All levels"
+      ],
+      "tags": [
+        "Crypto",
+        "Trading",
+        "Hackathon",
+        "USDC prizes",
+        "Remote",
+        "December 2026"
+      ],
+      "url": "https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/",
+      "sourceUrl": "https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/",
+      "summary": "Build a working Solana trading, risk, backtesting, or execution tool that uses CoinGecko data as a core input. The page permits paper trading and says profits are not required.",
+      "eligibility": "Individuals and teams worldwide, subject to Superteam Earn terms and CoinGecko regional rules. Work must be built during the hackathon; project must use Solana and CoinGecko API data.",
+      "reward": "Trading track cash: $3,000 USDC first, $2,000 second, $1,250 third; these winners also receive noncash API plans. Fourth and fifth receive noncash API plans only.",
+      "value": 5,
+      "effort": 12,
+      "deadlineDate": "2026-12-15",
+      "deadlineAt": "",
+      "sourceDeadline": "Build and submission window ends December 15, 2026; exact closing time not stated on the organizer page.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "December 2026",
+      "sourceState": "Application",
+      "sourceNote": "Official Superteam Earn trading-track listing confirms the prize split and submission requirements; the hackathon home page confirms the December 1–15 build window. Do not confuse the displayed combined prize value with cash. Complimentary Analyst API access form closes December 12 at 23:59 UTC.",
+      "checkedOn": "2026-12-04",
+      "suggestedTasks": [
+        "Claim complimentary CoinGecko Analyst API access by December 12",
+        "Build a Solana trading tool with CoinGecko data and a public demo",
+        "Submit to the Trading & Financial Markets track by December 15"
+      ],
+      "stream": "trading"
     }
   ]
 }
