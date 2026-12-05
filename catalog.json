@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 183,
-  "updatedAt": "2026-12-04T18:32:53Z",
+  "revision": 184,
+  "updatedAt": "2026-12-05T15:05:46Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-03T16:00:11Z",
+      "checkedAt": "2026-12-05T15:05:46Z",
       "outcome": "success",
-      "summary": "Verified and added two paid 2027 computing research programs: Illinois secure quantum networks and UT Austin TACC cyberinfrastructure."
+      "summary": "Verified and added three new paid 2027 undergraduate AI and data-science research programs from Columbia, Illinois and Utah."
     },
     {
       "id": "spreadsheet",
@@ -25269,6 +25269,126 @@
         "Submit to the Trading & Financial Markets track by December 15"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "columbia-leap-climate-data-science-reu-2027",
+      "title": "Columbia LEAP Climate and Data Science REU — Summer 2027",
+      "organization": "Columbia University LEAP",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Data science",
+        "Machine learning",
+        "Climate",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://leap.columbia.edu/education-2/2027-leap-summer-reu-program-info/",
+      "sourceUrl": "https://leap.columbia.edu/education-2/2027-leap-summer-reu-program-info/",
+      "summary": "Ten-week research experience applying data science and machine learning to climate science, with a two-week bootcamp followed by mentored projects at Columbia.",
+      "eligibility": "Rising sophomore, junior, or senior in fall 2027 at a U.S. college or university; admission limited to U.S. citizens and permanent residents. Prior coding is helpful but not required.",
+      "reward": "$700 per week for 10 weeks ($7,000 total); campus housing for students who need it and travel stipend for eligible students.",
+      "value": 5,
+      "effort": 6,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "2027-02-02T04:59:00Z",
+      "sourceDeadline": "February 1, 2027 at 11:59 p.m. Eastern Time; recommendation due at the same time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official LEAP 2027 page confirms application opened December 4, deadline, eligibility, stipend, housing and linked online application. Recommendation must be emailed separately.",
+      "checkedOn": "2026-12-05",
+      "suggestedTasks": [
+        "Prepare resume, transcript, and 500-word statement of interest",
+        "Request an academic recommendation",
+        "Apply by February 1, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "illinois-ai-for-science-reu-2027-2028",
+      "title": "AI@Illinois REU: AI for Science — 2027–2028",
+      "organization": "University of Illinois Urbana-Champaign",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Artificial intelligence",
+        "Computer science",
+        "Research",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://my.ece.illinois.edu/submit/go.asp?id=2063",
+      "sourceUrl": "https://psl-uillinois.github.io/REU-AI-Illinois/",
+      "summary": "Nine weeks of full-time summer AI research in materials, simulation, devices, or experiments, followed by about six hours a week of research through May 2028.",
+      "eligibility": "Undergraduate at a two-year or four-year institution in a STEM field; enrolled spring 2027 and not graduating before August 2027; U.S. citizen, national, or permanent resident; minimum 3.0 GPA; must be available for summer and academic-year portions.",
+      "reward": "$700 per week for nine summer weeks ($6,300), covered campus housing and travel; academic-year stipend scaled to hours if the program continues.",
+      "value": 5,
+      "effort": 8,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "2027-02-02T05:59:00Z",
+      "sourceDeadline": "February 1, 2027 at 11:59 p.m. Central Standard Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "2027–2028",
+      "sourceState": "Application",
+      "sourceNote": "Official Illinois ECE and AI@Illinois pages confirm the 2027–2028 program; direct university application form is live. The May 2028 continuation is a material time commitment.",
+      "checkedOn": "2026-12-05",
+      "suggestedTasks": [
+        "Confirm eligibility and availability through May 2028",
+        "Prepare one-page resume, transcripts, essays, and one reference",
+        "Apply by February 1, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "utah-intelligent-systems-reu-2027",
+      "title": "University of Utah Intelligent Systems REU — Summer 2027",
+      "organization": "University of Utah Electrical and Computer Engineering",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Machine learning",
+        "Computer vision",
+        "Intelligent systems",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/7581/opportunity/12287",
+      "sourceUrl": "https://www.ece.utah.edu/reu-site-program/",
+      "summary": "Ten-week research program in intelligent systems, including machine learning, vision, imaging, and sensing projects. The program also introduces entrepreneurship.",
+      "eligibility": "Undergraduates pursuing an associate or bachelor's degree who are U.S. citizens, U.S. nationals, or permanent residents. Prior research experience is not required.",
+      "reward": "$7,000 total summer stipend; travel allowance and free campus housing for non-local students.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-03",
+      "deadlineAt": "",
+      "sourceDeadline": "February 3, 2027; exact application closing time not stated. Reference letters due February 5.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official University of Utah page says 2027 applications are open and links directly to its NSF ETAP application. Two reference letters, transcript, research-interest statement and personal statement required.",
+      "checkedOn": "2026-12-05",
+      "suggestedTasks": [
+        "Choose preferred machine-learning or vision projects",
+        "Request two reference letters and prepare statements",
+        "Apply by February 3, 2027"
+      ],
+      "stream": "internships"
     }
   ]
 }
