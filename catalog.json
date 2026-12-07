@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 185,
-  "updatedAt": "2026-12-06T15:04:08Z",
+  "revision": 186,
+  "updatedAt": "2026-12-07T15:03:06Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-06T15:04:08Z",
+      "checkedAt": "2026-12-07T15:03:06Z",
       "outcome": "success",
-      "summary": "Verified and added two paid 2027 research programs from CERN openlab and the University of Dayton."
+      "summary": "Verified and added two paid 2027 computational and quantitative cancer research programs from Memorial Sloan Kettering."
     },
     {
       "id": "spreadsheet",
@@ -25468,6 +25468,86 @@
         "Check whether your CS degree is accepted as science or engineering",
         "Prepare a 750-word personal statement, resume, transcript, and two references",
         "Apply through the university's linked form by January 31, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "mskcc-qsure-quantitative-sciences-2027",
+      "title": "MSK QSURE Quantitative Sciences Undergraduate Research Experience 2027",
+      "organization": "Memorial Sloan Kettering Cancer Center",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Data science",
+        "Statistics",
+        "Computational oncology",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://admissions.mskcc.org/apply/?sr=6422b8c9-b83c-4d7b-a508-962629f193b4",
+      "sourceUrl": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
+      "summary": "Ten-week, mentor-led quantitative research internship in cancer data, including biostatistics, epidemiology, health outcomes, or computational oncology. Work may involve statistical programming and data analysis.",
+      "eligibility": "Full-time undergraduate in good standing graduating after December 2027, with authorization to work in the United States. Competitive applicants have college statistics coursework, Python or another statistical programming language, and interest in quantitative health research.",
+      "reward": "$6,375 stipend for the ten-week program; housing available for accepted students.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-01-19",
+      "deadlineAt": "2027-01-19T13:00:00Z",
+      "sourceDeadline": "January 19, 2027, 8:00 a.m. Eastern time; applications complete by January 4 receive first review.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official MSK QSURE 2027 page confirms the live application and deadline. A primary recommendation letter is required for an application to be considered complete; the program's portal is on admissions.mskcc.org.",
+      "checkedOn": "2026-12-07",
+      "suggestedTasks": [
+        "Confirm work authorization and college statistics background",
+        "Prepare resume, approximately 500-word interest statement, and one primary recommendation",
+        "Submit a complete application by January 4 for first review or January 19 final cutoff"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "mskcc-computational-biology-summer-program-2027",
+      "title": "MSK Computational Biology Summer Program 2027",
+      "organization": "Memorial Sloan Kettering Cancer Center",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Computer science",
+        "Computational biology",
+        "Data science",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://admissions.mskcc.org/apply/?sr=dca6031a-7b08-4c08-9370-18bf8f5ea832",
+      "sourceUrl": "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/computational-biology-summer-program-cbsp",
+      "summary": "Ten-week research program for computer science and applied math undergraduates to use computational methods on biomedical questions at MSK, Weill Cornell, or Rockefeller University.",
+      "eligibility": "Current undergraduate freshman, sophomore, or junior in computer science, applied mathematics, or a related field; should have at least a 3.0 GPA and college programming courses. Non-U.S. citizens at U.S. universities may apply if they can provide U.S. work authorization; MSK does not sponsor visas.",
+      "reward": "$6,500 summer stipend; housing is available.",
+      "value": 4,
+      "effort": 7,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "2027-02-01T13:00:00Z",
+      "sourceDeadline": "February 1, 2027, 8:00 a.m. Eastern time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official MSK 2027 program page confirms the application window, stipend, and requirements. Two faculty recommendations and an unofficial transcript are needed. The distinct CBSP application is on admissions.mskcc.org.",
+      "checkedOn": "2026-12-07",
+      "suggestedTasks": [
+        "Prepare resume, unofficial transcript, and admissions essay",
+        "Request two faculty recommendation letters",
+        "Submit the CBSP application by February 1, 2027"
       ],
       "stream": "internships"
     }
