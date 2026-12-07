@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 184,
-  "updatedAt": "2026-12-05T15:05:46Z",
+  "revision": 185,
+  "updatedAt": "2026-12-06T15:04:08Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-05T15:05:46Z",
+      "checkedAt": "2026-12-06T15:04:08Z",
       "outcome": "success",
-      "summary": "Verified and added three new paid 2027 undergraduate AI and data-science research programs from Columbia, Illinois and Utah."
+      "summary": "Verified and added two paid 2027 research programs from CERN openlab and the University of Dayton."
     },
     {
       "id": "spreadsheet",
@@ -25387,6 +25387,87 @@
         "Choose preferred machine-learning or vision projects",
         "Request two reference letters and prepare statements",
         "Apply by February 3, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "cern-openlab-summer-student-programme-2027",
+      "title": "CERN openlab Summer Student Programme 2027",
+      "organization": "CERN openlab",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Paid",
+        "Computer science",
+        "Artificial intelligence",
+        "Data science",
+        "Switzerland",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/CERN/publication/d0306d4e-d29b-43ef-944d-1572ea294ad3?dcr_ci=CERN",
+      "sourceUrl": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+      "summary": "Nine-week, on-site computing research placement at CERN in Geneva, working with a supervisor on advanced software, data, AI, or infrastructure projects and presenting results.",
+      "eligibility": "Bachelor's or master's student in computer science, mathematics, engineering, or physics with a strong computing profile; at least six semesters of full-time university study completed by summer 2027; enrolled throughout the placement, proficient in English, and no prior CERN summer student participation. All nationalities may apply.",
+      "reward": "CHF 94 net per calendar day for nine weeks (about CHF 5,922 total), CERN health insurance, lump-sum travel allowance after the stay, and help finding accommodation.",
+      "value": 5,
+      "effort": 7,
+      "deadlineDate": "2027-01-21",
+      "deadlineAt": "2027-01-21T22:59:00Z",
+      "sourceDeadline": "January 21, 2027, before 23:59 Geneva time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official CERN careers page and openlab FAQ confirm the live 2027 application, deadline, compensation, all-nationalities eligibility, and six-semester requirement. This is the computing-focused openlab program, separate from the general CERN Summer Student Programme already tracked.",
+      "checkedOn": "2026-12-06",
+      "suggestedTasks": [
+        "Confirm six semesters will be complete by June 2027",
+        "Request a recent academic reference and obtain official transcript and enrollment certificate",
+        "Submit the CERN openlab application by January 21, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "university-of-dayton-semiconductor-photonics-reu-2027",
+      "title": "University of Dayton Semiconductor Electronics and Photonics REU — Summer 2027",
+      "organization": "University of Dayton",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Semiconductors",
+        "Photonics",
+        "Neuromorphic computing",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://udayton.edu/engineering/research/reu-semiconductor.php",
+      "sourceUrl": "https://udayton.edu/engineering/research/reu-semiconductor.php",
+      "summary": "Ten-week mentored research in semiconductor and photonic devices, including possible optical-memory and neuromorphic-computing projects. No prior research or semiconductor experience is required.",
+      "eligibility": "Active undergraduate in a science or engineering degree at an accredited institution; NSF funding is limited to U.S. citizens, U.S. nationals, and permanent residents. No minimum GPA or semiconductor experience.",
+      "reward": "$7,000 stipend after successful completion, campus housing, partial meal allowance, and up to $1,000 round-trip travel support.",
+      "value": 3,
+      "effort": 5,
+      "deadlineDate": "2027-01-31",
+      "deadlineAt": "",
+      "sourceDeadline": "January 31, 2027; exact closing time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official university 2027 page confirms the application opened December 1 and links to its online form; prepare a 750-word statement, resume, transcript, and two references.",
+      "checkedOn": "2026-12-06",
+      "suggestedTasks": [
+        "Check whether your CS degree is accepted as science or engineering",
+        "Prepare a 750-word personal statement, resume, transcript, and two references",
+        "Apply through the university's linked form by January 31, 2027"
       ],
       "stream": "internships"
     }
