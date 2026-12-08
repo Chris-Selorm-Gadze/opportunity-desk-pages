@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 186,
-  "updatedAt": "2026-12-07T15:03:06Z",
+  "revision": 187,
+  "updatedAt": "2026-12-08T14:58:56Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-07T15:03:06Z",
+      "checkedAt": "2026-12-08T14:58:56Z",
       "outcome": "success",
-      "summary": "Verified and added two paid 2027 computational and quantitative cancer research programs from Memorial Sloan Kettering."
+      "summary": "Verified and added four funded 2027 AI, cybersecurity, and quantum research programs from Stanford, Embry-Riddle, and Washington."
     },
     {
       "id": "spreadsheet",
@@ -25548,6 +25548,166 @@
         "Prepare resume, unofficial transcript, and admissions essay",
         "Request two faculty recommendation letters",
         "Submit the CBSP application by February 1, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "stanford-reglab-summer-institute-2027",
+      "title": "Stanford RegLab Summer Institute 2027",
+      "organization": "Stanford Regulation, Evaluation, and Governance Lab",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Funded",
+        "Artificial intelligence",
+        "Data science",
+        "Public interest",
+        "United States",
+        "Summer 2027"
+      ],
+      "url": "https://reglab.stanford.edu/work-with-us/",
+      "sourceUrl": "https://reglab.stanford.edu/work-with-us/",
+      "summary": "Full-time, 10–12-week summer research program for students working at the intersection of AI, data science, and government policy.",
+      "eligibility": "Undergraduate or graduate students from any academic institution. The lab encourages applicants with machine learning, data science, causal inference, or statistics experience; specific citizenship and year requirements are not stated.",
+      "reward": "Funded summer program; stipend amount and housing or travel support not stated.",
+      "value": 4,
+      "effort": 5,
+      "deadlineDate": "2027-01-15",
+      "deadlineAt": "",
+      "sourceDeadline": "First application deadline January 15, 2027; second deadline March 1, 2027; applications reviewed on a rolling basis.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Stanford RegLab page confirms the 2027 program and live general interest form. Applicants must indicate interest in the Summer Institute. Location and stipend amount are not specified on the program page.",
+      "checkedOn": "2026-12-08",
+      "suggestedTasks": [
+        "Prepare a short cover note, CV, transcript, and writing or code sample",
+        "Select Summer Institute in the linked general interest form",
+        "Submit by January 15, 2027 for early consideration"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "embry-riddle-uav-cybersecurity-reu-2027",
+      "title": "Embry-Riddle UAV Cybersecurity REU 2027",
+      "organization": "Embry-Riddle Aeronautical University",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Cybersecurity",
+        "Artificial intelligence",
+        "Unmanned aerial vehicles",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8642/opportunity/12319",
+      "sourceUrl": "https://erau.edu/research-and-innovation/undergraduate-research/research-experiences-for-undergraduates",
+      "summary": "Ten-week faculty-mentored research program on cybersecurity for unmanned aerial vehicles, with AI training, simulations, Capture the Flag activities, and a research symposium.",
+      "eligibility": "U.S. citizen, U.S. national, or permanent resident; undergraduate in computer science, computer engineering, aerospace or electrical engineering, mathematics, or a related computing field; minimum 3.0 cumulative GPA; available full time on campus.",
+      "reward": "$7,000 stipend, single-occupancy campus housing, $160 weekly meal allowance, and up to $500 travel reimbursement.",
+      "value": 5,
+      "effort": 6,
+      "deadlineDate": "2027-01-24",
+      "deadlineAt": "",
+      "sourceDeadline": "January 24, 2027; exact closing time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Embry-Riddle 2027 REU page confirms applications opened December 8 and links directly to the NSF ETAP opportunity. The program runs May 24–July 30, 2027.",
+      "checkedOn": "2026-12-08",
+      "suggestedTasks": [
+        "Prepare resume, transcript, and cybersecurity research interests",
+        "Open the specific NSF ETAP application and check required materials",
+        "Submit by January 24, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "embry-riddle-agile-ai-safety-critical-reu-2027",
+      "title": "Embry-Riddle Agile AI for Safety-Critical Systems REU 2027",
+      "organization": "Embry-Riddle Aeronautical University",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Artificial intelligence",
+        "Software engineering",
+        "Reinforcement learning",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://erau.edu/research-and-innovation/undergraduate-research/research-experiences-for-undergraduates",
+      "sourceUrl": "https://erau.edu/research-and-innovation/undergraduate-research/research-experiences-for-undergraduates",
+      "summary": "Twelve-week team research program applying reinforcement learning and deep learning to safety-critical systems, with Scrum-based software development and testing.",
+      "eligibility": "U.S. citizen, U.S. national, or permanent resident; undergraduate majoring in computer science or a closely related field; at least sophomore year completed by summer 2027; minimum 2.8 GPA; not a graduating senior.",
+      "reward": "$8,400 stipend, single-occupancy campus housing, $160 weekly meal allowance, and up to $600 travel reimbursement.",
+      "value": 5,
+      "effort": 6,
+      "deadlineDate": "2027-01-24",
+      "deadlineAt": "",
+      "sourceDeadline": "January 24, 2027; exact closing time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Embry-Riddle 2027 REU page confirms applications opened December 8 and links to NSF ETAP for submission. The program runs May 17–August 6, 2027; check the portal for the specific opportunity.",
+      "checkedOn": "2026-12-08",
+      "suggestedTasks": [
+        "Confirm sophomore-year completion and full summer availability",
+        "Prepare resume and describe AI or software project work",
+        "Apply through NSF ETAP by January 24, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "quantum-at-uw-reu-2027",
+      "title": "Quantum@UW REU 2027",
+      "organization": "University of Washington",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Quantum computing",
+        "Cryptography",
+        "Algorithms",
+        "United States",
+        "On-site",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/7795/opportunity/12346",
+      "sourceUrl": "https://quantumreu.cs.washington.edu/",
+      "summary": "Ten-week NSF-funded research program in Seattle spanning quantum algorithms, cryptography, complexity theory, and quantum computing hardware.",
+      "eligibility": "U.S. citizen, U.S. national, or permanent resident; currently an undergraduate at any college or university; at least 18 by program start; one undergraduate quantum information or quantum mechanics course completed or expected by summer 2027, or equivalent background.",
+      "reward": "$7,000 stipend, free housing, up to $600 travel allowance, and a small meal allowance.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-05",
+      "deadlineAt": "2027-02-06T04:59:00Z",
+      "sourceDeadline": "February 5, 2027 at 11:59 p.m. Eastern Standard Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official University of Washington program page confirms the 2027 live NSF ETAP link, deadline, funding, and prerequisite. Theory applicants must also submit a solution to the application problem.",
+      "checkedOn": "2026-12-08",
+      "suggestedTasks": [
+        "Verify your quantum coursework or equivalent background",
+        "Prepare CV, transcript, interest statement, and one recommender",
+        "Apply by February 5, 2027"
       ],
       "stream": "internships"
     }
