@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 187,
-  "updatedAt": "2026-12-08T14:58:56Z",
+  "revision": 188,
+  "updatedAt": "2026-12-09T14:59:23Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-08T14:58:56Z",
+      "checkedAt": "2026-12-09T14:59:23Z",
       "outcome": "success",
-      "summary": "Verified and added four funded 2027 AI, cybersecurity, and quantum research programs from Stanford, Embry-Riddle, and Washington."
+      "summary": "Verified and added three funded or NSF-sponsored 2027 AI, computing, and quantum undergraduate research programs."
     },
     {
       "id": "spreadsheet",
@@ -25708,6 +25708,123 @@
         "Verify your quantum coursework or equivalent background",
         "Prepare CV, transcript, interest statement, and one recommender",
         "Apply by February 5, 2027"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "jhu-ai-care-reu-2027",
+      "title": "Johns Hopkins AI-CARE Summer REU 2027",
+      "organization": "Johns Hopkins University",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "AI",
+        "Robotics",
+        "Healthcare",
+        "Research",
+        "Baltimore",
+        "Summer 2027"
+      ],
+      "url": "https://apply2.jhu.edu/apply/?sr=9488aaa8-75b4-438e-9e4f-552926138ed9",
+      "sourceUrl": "https://lcsr.jhu.edu/education/summer-reu-program/",
+      "summary": "Ten-week faculty-mentored research in AI for sensing, robotics, and healthcare, with projects matched to student interests.",
+      "eligibility": "U.S. citizen or permanent resident; undergraduate at a U.S. institution; completed freshman year and at least one semester of engineering coursework by start; not graduating before summer 2027.",
+      "reward": "NSF-sponsored research experience; stipend amount not stated on 2027 page.",
+      "value": 4,
+      "effort": 7,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "",
+      "sourceDeadline": "February 1, 2027; time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official JHU program page links to its application portal. Requires statement, resume, transcript, two recommendations, and ranked project choices.",
+      "checkedOn": "2026-12-09",
+      "suggestedTasks": [
+        "Review 2027 project list and rank top three",
+        "Request two recommendations",
+        "Submit application by February 1"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "mit-haystack-reu-2027",
+      "title": "MIT Haystack Observatory REU 2027",
+      "organization": "MIT Haystack Observatory",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Python",
+        "Machine learning",
+        "Scientific computing",
+        "Westford, MA",
+        "Summer 2027"
+      ],
+      "url": "https://www.haystack.mit.edu/reu2027-app",
+      "sourceUrl": "https://www.haystack.mit.edu/haystack-public-outreach/research-experiences-for-undergraduates-reu/",
+      "summary": "Ten-week summer research with projects in telescope control software, satellite data machine learning, and open-source scientific computing.",
+      "eligibility": "U.S. citizen or permanent resident; undergraduate who has not graduated before the June 2027 start.",
+      "reward": "$620 weekly stipend for ten weeks; housing and daily transportation provided; limited travel support.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "",
+      "sourceDeadline": "February 1, 2027; time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official MIT application instructions include form and separate uploads. Program is contingent on NSF funding approval.",
+      "checkedOn": "2026-12-09",
+      "suggestedTasks": [
+        "Choose three preferred research projects",
+        "Prepare cover letter, resume, and transcript",
+        "Submit form and uploads and request reference by February 1"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "ucsb-quantum-foundry-undergraduate-internship-2027",
+      "title": "UCSB Quantum Foundry Undergraduate Research Internship 2027",
+      "organization": "UC Santa Barbara NSF Quantum Foundry",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Quantum",
+        "Research",
+        "Santa Barbara",
+        "Housing",
+        "Summer 2027"
+      ],
+      "url": "https://portals.csep.ucsb.edu/apply/training/application.php?Program=QF&Term=M27",
+      "sourceUrl": "https://quantumfoundry.ucsb.edu/education/undergraduate",
+      "summary": "Eight-week mentored research in quantum materials and electronics, with possible computational projects among participating faculty.",
+      "eligibility": "U.S. citizen or permanent resident; undergraduate 18+ by June 21, 2027; science, engineering, or mathematics major; at least four semester calculus units and 12 science/engineering units.",
+      "reward": "$5,000 stipend plus housing for visiting students; local housing support also available.",
+      "value": 3,
+      "effort": 6,
+      "deadlineDate": "2027-02-07",
+      "deadlineAt": "2027-02-08T07:59:00Z",
+      "sourceDeadline": "February 7, 2027, 11:59 p.m. Pacific Time; recommendation due February 15.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Direct UCSB application portal is live. The program emphasizes quantum materials, so choose a computational faculty project if aligned.",
+      "checkedOn": "2026-12-09",
+      "suggestedTasks": [
+        "Confirm calculus and science course credits",
+        "Select potential faculty mentors and ask one recommender",
+        "Apply by February 7"
       ],
       "stream": "internships"
     }
