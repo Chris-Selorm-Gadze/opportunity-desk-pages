@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 188,
-  "updatedAt": "2026-12-09T14:59:23Z",
+  "revision": 189,
+  "updatedAt": "2026-12-10T14:57:38Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-09T14:59:23Z",
+      "checkedAt": "2026-12-10T14:57:38Z",
       "outcome": "success",
-      "summary": "Verified and added three funded or NSF-sponsored 2027 AI, computing, and quantum undergraduate research programs."
+      "summary": "Verified and added Georgia Tech's paid 2027 SURE research program."
     },
     {
       "id": "spreadsheet",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-04T18:32:53Z",
+      "checkedAt": "2026-12-10T14:57:38Z",
       "outcome": "success",
-      "summary": "Verified and added three new cash-prize trading and crypto developer challenges with official live pages and deadlines."
+      "summary": "Verified and added a 2027 intercollegiate cash-prize stock pitch competition."
     },
     {
       "id": "travel",
@@ -25825,6 +25825,83 @@
         "Confirm calculus and science course credits",
         "Select potential faculty mentors and ask one recommender",
         "Apply by February 7"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "uga-stock-pitch-competition-2027",
+      "title": "University of Georgia Stock Pitch Competition 2027",
+      "organization": "University of Georgia Terry College of Business",
+      "category": "Finance & bounties",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Trading",
+        "Stock pitch",
+        "Cash prize",
+        "Athens, GA",
+        "2027"
+      ],
+      "url": "https://www.terry.uga.edu/current-students/student-orgs/smif/stock-pitch-competition/",
+      "sourceUrl": "https://www.terry.uga.edu/current-students/student-orgs/smif/stock-pitch-competition/",
+      "summary": "Intercollegiate teams pitch a long or short recommendation on a U.S.-listed stock above $1 billion in market value to finance professionals.",
+      "eligibility": "Teams of two to four undergraduate students; in-person attendance in Athens, Georgia on February 18–19, 2027 is mandatory.",
+      "reward": "$3,000 first prize, $2,000 second, $1,000 third; lodging provided for selected teams.",
+      "value": 4,
+      "effort": 12,
+      "deadlineDate": "2027-01-15",
+      "deadlineAt": "2027-01-16T04:59:00Z",
+      "sourceDeadline": "January 15, 2027, 11:59 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "2027",
+      "sourceState": "Application",
+      "sourceNote": "Official UGA page links to the 2027 application form. The Google form requires access and could not be independently opened without authentication.",
+      "checkedOn": "2026-12-10",
+      "suggestedTasks": [
+        "Form a team of two to four undergraduates",
+        "Prepare a PDF stock pitch on a U.S.-listed company",
+        "Apply by January 15"
+      ],
+      "stream": "trading"
+    },
+    {
+      "id": "georgia-tech-sure-2027",
+      "title": "Georgia Tech SURE Summer Research 2027",
+      "organization": "Georgia Institute of Technology",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Computing",
+        "Engineering",
+        "Research",
+        "Atlanta",
+        "Summer 2027"
+      ],
+      "url": "https://sure.gatech.edu/apply",
+      "sourceUrl": "https://sure.gatech.edu/about-sure",
+      "summary": "Ten-week mentored research in computing, engineering, or science for rising juniors and seniors considering graduate study.",
+      "eligibility": "Rising junior or senior at a U.S.-based college in computing, engineering, science, or related technology; 2.75+ GPA; U.S. citizen or permanent resident; not graduating by May 2027.",
+      "reward": "$6,000 stipend and on-campus housing; stipend is intended to cover most meals, ground transport, and travel.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-15",
+      "deadlineAt": "",
+      "sourceDeadline": "February 15, 2027; time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official 2027 Georgia Tech pages confirm application dates, stipend, eligibility, and portal. Applicant should verify citizenship and academic standing.",
+      "checkedOn": "2026-12-10",
+      "suggestedTasks": [
+        "Select three preferred faculty labs",
+        "Request one faculty reference",
+        "Submit statement and transcript by February 15"
       ],
       "stream": "internships"
     }
