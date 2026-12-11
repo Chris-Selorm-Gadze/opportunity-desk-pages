@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 189,
-  "updatedAt": "2026-12-10T14:57:38Z",
+  "revision": 190,
+  "updatedAt": "2026-12-11T15:07:17Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-10T14:57:38Z",
+      "checkedAt": "2026-12-11T15:07:17Z",
       "outcome": "success",
-      "summary": "Verified and added Georgia Tech's paid 2027 SURE research program."
+      "summary": "Verified and added two paid 2027 HCI and robotics undergraduate research programs."
     },
     {
       "id": "spreadsheet",
@@ -25902,6 +25902,84 @@
         "Select three preferred faculty labs",
         "Request one faculty reference",
         "Submit statement and transcript by February 15"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "cmu-hcii-summer-research-2027",
+      "title": "Carnegie Mellon HCII Summer Undergraduate Research 2027",
+      "organization": "Carnegie Mellon University Human-Computer Interaction Institute",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Human-computer interaction",
+        "AI",
+        "Research",
+        "Pittsburgh",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8627/opportunity/12249",
+      "sourceUrl": "https://www.hcii.cmu.edu/summer-research-program/application",
+      "summary": "Ten-week mentored HCI research in areas such as human-centered AI, AR/VR, learning technology, and human-robot interaction.",
+      "eligibility": "Undergraduate at a U.S. institution graduating November 2027 or later; at least 18 by program start. U.S. citizens and residents receive funding priority; international students studying in the U.S. may apply with work authorization.",
+      "reward": "Paid stipend, travel support, food allowance, and covered on-campus housing; stipend amount not stated.",
+      "value": 5,
+      "effort": 7,
+      "deadlineDate": "2027-01-20",
+      "deadlineAt": "2027-01-21T04:59:00Z",
+      "sourceDeadline": "January 20, 2027, 11:59 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official CMU application page links to this NSF ETAP opportunity. Requires statement, resume, transcript, one recommendation, and ranked project choices.",
+      "checkedOn": "2026-12-11",
+      "suggestedTasks": [
+        "Rank five HCI research projects",
+        "Request one recommendation",
+        "Submit ETAP application by January 20"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "byu-robotics-pioneers-reu-2027",
+      "title": "BYU Robotics Pioneers REU 2027",
+      "organization": "Brigham Young University",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Robotics",
+        "AI",
+        "Autonomy",
+        "Provo, UT",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8621/opportunity/12233",
+      "sourceUrl": "https://robotics.byu.edu/reu/",
+      "summary": "Ten-week research in underwater autonomy, aerial mapping, multi-robot systems, and related robotics projects with BYU faculty.",
+      "eligibility": "Non-BYU undergraduate at an accredited U.S. college; U.S. citizen or permanent resident; at least one semester remaining after summer 2027; visiting-student eligibility includes 2.5+ GPA and BYU Honor Code.",
+      "reward": "$7,000 stipend plus a settling-in stipend; possible conference travel funding.",
+      "value": 4,
+      "effort": 7,
+      "deadlineDate": "2027-01-20",
+      "deadlineAt": "",
+      "sourceDeadline": "January 20, 2027; time not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "This is BYU's Robotics Pioneers REU, distinct from its Physics and Astronomy REU already on the Desk. Official BYU page links directly to this ETAP application.",
+      "checkedOn": "2026-12-11",
+      "suggestedTasks": [
+        "Choose four robotics project areas",
+        "Prepare one-page resume and transcript",
+        "Submit ETAP application by January 20"
       ],
       "stream": "internships"
     }
