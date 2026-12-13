@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 190,
-  "updatedAt": "2026-12-11T15:07:17Z",
+  "revision": 191,
+  "updatedAt": "2026-12-13T03:28:20Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-11T15:07:17Z",
+      "checkedAt": "2026-12-13T03:28:20Z",
       "outcome": "success",
-      "summary": "Verified and added two paid 2027 HCI and robotics undergraduate research programs."
+      "summary": "Verified and added three paid 2027 technology, research, and business analysis internships at the Minneapolis Fed."
     },
     {
       "id": "spreadsheet",
@@ -25980,6 +25980,124 @@
         "Choose four robotics project areas",
         "Prepare one-page resume and transcript",
         "Submit ETAP application by January 20"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "minneapolis-fed-tech-intern-r0000033975-2027",
+      "title": "Federal Reserve Bank of Minneapolis Technology Intern — Summer 2027",
+      "organization": "Federal Reserve Bank of Minneapolis",
+      "category": "Internships",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Technology",
+        "Software",
+        "Cybersecurity",
+        "AI",
+        "Minneapolis",
+        "Summer 2027"
+      ],
+      "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Undergraduate-Intern---Technology-Focus_R-0000033975-1",
+      "sourceUrl": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Undergraduate-Intern---Technology-Focus_R-0000033975-1",
+      "summary": "Twelve-week internship across application development, cybersecurity, cloud infrastructure, and AI/ML work at a Federal Reserve Bank.",
+      "eligibility": "Pursuing a post-secondary degree; enrolled when applying; graduation December 2026 or later. Applicants needing immigration sponsorship now or later are ineligible; some placements require U.S. citizenship.",
+      "reward": "$23 per hour, 40 hours per week for 12 weeks. No relocation, housing, or travel reimbursement.",
+      "value": 5,
+      "effort": 4,
+      "deadlineDate": "2027-01-03",
+      "deadlineAt": "",
+      "sourceDeadline": "January 3, 2027 at midnight; timezone not stated.",
+      "confidence": "Timezone unconfirmed",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Federal Reserve System Workday posting verified live December 12. On-site in Minneapolis.",
+      "checkedOn": "2026-12-12",
+      "suggestedTasks": [
+        "Tailor resume to software, cybersecurity, or AI projects",
+        "Confirm U.S. work authorization",
+        "Apply by January 3"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "minneapolis-fed-research-intern-r0000033978-2027",
+      "title": "Federal Reserve Bank of Minneapolis Research Intern — Summer 2027",
+      "organization": "Federal Reserve Bank of Minneapolis",
+      "category": "Internships",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Research",
+        "Data analysis",
+        "Economics",
+        "Minneapolis",
+        "Summer 2027"
+      ],
+      "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Undergraduate-Intern---Research-Focus_R-0000033978-1",
+      "sourceUrl": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Undergraduate-Intern---Research-Focus_R-0000033978-1",
+      "summary": "Twelve-week research internship involving data cleaning, statistical programming in R or Stata, and economic or community-development analysis.",
+      "eligibility": "Pursuing a post-secondary degree; enrolled when applying; graduation December 2026 or later. Applicants needing immigration sponsorship now or later are ineligible; some placements require U.S. citizenship.",
+      "reward": "$23 per hour, 40 hours per week for 12 weeks. No relocation, housing, or travel reimbursement.",
+      "value": 4,
+      "effort": 4,
+      "deadlineDate": "2027-01-03",
+      "deadlineAt": "",
+      "sourceDeadline": "January 3, 2027 at midnight; timezone not stated.",
+      "confidence": "Timezone unconfirmed",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Federal Reserve System Workday posting verified live December 12. On-site in Minneapolis.",
+      "checkedOn": "2026-12-12",
+      "suggestedTasks": [
+        "Highlight data analysis and programming projects",
+        "Confirm U.S. work authorization",
+        "Apply by January 3"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "minneapolis-fed-business-analysis-intern-r0000033976-2027",
+      "title": "Federal Reserve Bank of Minneapolis Business Analysis Intern — Summer 2027",
+      "organization": "Federal Reserve Bank of Minneapolis",
+      "category": "Internships",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Finance",
+        "Business analysis",
+        "Data",
+        "Minneapolis",
+        "Summer 2027"
+      ],
+      "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Undergraduate-Intern---Business-Analysis-Focus_R-0000033976",
+      "sourceUrl": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Undergraduate-Intern---Business-Analysis-Focus_R-0000033976",
+      "summary": "Twelve-week internship supporting financial and regulatory data analysis, risk assessments, reporting, and Power BI work.",
+      "eligibility": "Pursuing a post-secondary degree; enrolled when applying; graduation December 2026 or later. Applicants needing immigration sponsorship now or later are ineligible; some placements require U.S. citizenship.",
+      "reward": "$23 per hour, 40 hours per week for 12 weeks. No relocation, housing, or travel reimbursement.",
+      "value": 4,
+      "effort": 4,
+      "deadlineDate": "2027-01-03",
+      "deadlineAt": "",
+      "sourceDeadline": "January 3, 2027 at midnight; timezone not stated.",
+      "confidence": "Timezone unconfirmed",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Federal Reserve System Workday posting verified live December 12. On-site in Minneapolis.",
+      "checkedOn": "2026-12-12",
+      "suggestedTasks": [
+        "Highlight financial-data or risk-analysis coursework",
+        "Confirm U.S. work authorization",
+        "Apply by January 3"
       ],
       "stream": "internships"
     }
