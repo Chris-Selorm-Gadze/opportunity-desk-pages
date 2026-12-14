@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 191,
-  "updatedAt": "2026-12-13T03:28:20Z",
+  "revision": 192,
+  "updatedAt": "2026-12-14T21:43:13Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-13T03:28:20Z",
+      "checkedAt": "2026-12-14T21:43:13Z",
       "outcome": "success",
-      "summary": "Verified and added three paid 2027 technology, research, and business analysis internships at the Minneapolis Fed."
+      "summary": "Added one verified paid 2027 undergraduate research program at UConn."
     },
     {
       "id": "spreadsheet",
@@ -26097,6 +26097,45 @@
       "suggestedTasks": [
         "Highlight financial-data or risk-analysis coursework",
         "Confirm U.S. work authorization",
+        "Apply by January 3"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "uconn-navy-stem-surf-2027",
+      "title": "UConn Naval STEM Summer Undergraduate Research Fellowship 2027",
+      "organization": "University of Connecticut",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Computer science",
+        "Engineering",
+        "Applied research",
+        "Travel support",
+        "Summer 2027"
+      ],
+      "url": "https://uconn.co1.qualtrics.com/jfe/form/SV_3gFdqDdglKI2pRY",
+      "sourceUrl": "https://navy-stem.uconn.edu/summer-programs/summer-undergraduate-research-fellowships-surf-2/",
+      "summary": "Ten-week faculty-mentored research program at UConn on naval-related applied research, including projects connected to undersea vehicles.",
+      "eligibility": "U.S. citizens who are undergraduate engineering or computer science majors. Applicants from universities nationwide are invited; no minimum GPA is stated.",
+      "reward": "$6,500 stipend, housing and meals, plus up to $500 in travel compensation.",
+      "value": 4,
+      "effort": 4,
+      "deadlineDate": "2027-01-03",
+      "deadlineAt": "",
+      "sourceDeadline": "January 3, 2027; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official UConn Naval Science and Technology Program page and linked application verified December 14. On-site in Storrs, Connecticut, June 1–August 6, 2027.",
+      "checkedOn": "2026-12-14",
+      "suggestedTasks": [
+        "Confirm U.S. citizenship eligibility",
+        "Prepare resume and research interests",
         "Apply by January 3"
       ],
       "stream": "internships"
