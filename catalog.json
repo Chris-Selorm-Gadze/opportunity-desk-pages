@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 192,
-  "updatedAt": "2026-12-14T21:43:13Z",
+  "revision": 193,
+  "updatedAt": "2026-12-15T16:42:31Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-14T21:43:13Z",
+      "checkedAt": "2026-12-15T16:42:31Z",
       "outcome": "success",
-      "summary": "Added one verified paid 2027 undergraduate research program at UConn."
+      "summary": "Added two verified paid summer 2027 Sony Music internships in New York City and Los Angeles."
     },
     {
       "id": "spreadsheet",
@@ -26137,6 +26137,87 @@
         "Confirm U.S. citizenship eligibility",
         "Prepare resume and research interests",
         "Apply by January 3"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "sony-music-nyc-summer-internship-2027",
+      "title": "Sony Music Summer 2027 Internship — New York City",
+      "organization": "Sony Music Entertainment",
+      "category": "Internships",
+      "levels": [
+        "Undergraduate",
+        "Early career"
+      ],
+      "tags": [
+        "Paid",
+        "Music",
+        "Studio/audio",
+        "Finance",
+        "Reporting and analytics",
+        "New York City",
+        "Summer 2027"
+      ],
+      "url": "https://careers.sonymusic.com/jobs/8965980002/",
+      "sourceUrl": "https://careers.sonymusic.com/jobs/8965980002/",
+      "summary": "On-site summer internship application spanning music industry teams including studio/audio, finance, reporting and analytics, touring, and business development. Department placements depend on hiring needs.",
+      "eligibility": "Enrolled in an accredited associate's, bachelor's, or graduate degree program; at least sophomore standing; authorized to work in the U.S.; able to work on-site in New York City. No relocation assistance.",
+      "reward": "$17 per hour; no relocation assistance.",
+      "value": 3,
+      "effort": 3,
+      "deadlineDate": "2027-01-15",
+      "deadlineAt": "2027-01-15T22:00:00Z",
+      "sourceDeadline": "January 15, 2027 at 5 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Sony Music Entertainment careers listing verified December 15. Program runs May 25–August 12, 2027.",
+      "checkedOn": "2026-12-15",
+      "suggestedTasks": [
+        "Select studio/audio, finance, or analytics interests",
+        "Prepare resume and official transcript",
+        "Apply by January 15"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "sony-music-la-summer-internship-2027",
+      "title": "Sony Music Summer 2027 Internship — Los Angeles",
+      "organization": "Sony Music Entertainment",
+      "category": "Internships",
+      "levels": [
+        "Undergraduate",
+        "Early career"
+      ],
+      "tags": [
+        "Paid",
+        "Music",
+        "Reporting and analytics",
+        "Touring and events",
+        "Los Angeles",
+        "Summer 2027"
+      ],
+      "url": "https://careers.sonymusic.com/jobs/8965995002/",
+      "sourceUrl": "https://careers.sonymusic.com/jobs/8965995002/",
+      "summary": "On-site summer internship application for Sony Music teams in Los Angeles, with possible placements in reporting and analytics, touring and events, marketing, and other music business functions. Department placements depend on hiring needs.",
+      "eligibility": "Enrolled in an accredited associate's, bachelor's, or graduate degree program; at least sophomore standing; authorized to work in the U.S.; able to work on-site in Los Angeles. No relocation assistance.",
+      "reward": "$17.20 per hour; no relocation assistance.",
+      "value": 3,
+      "effort": 3,
+      "deadlineDate": "2027-01-15",
+      "deadlineAt": "2027-01-15T22:00:00Z",
+      "sourceDeadline": "January 15, 2027 at 5 p.m. Eastern Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Sony Music Entertainment careers listing verified December 15. Program runs May 25–August 12, 2027.",
+      "checkedOn": "2026-12-15",
+      "suggestedTasks": [
+        "Select analytics or touring and events interests",
+        "Prepare resume and official transcript",
+        "Apply by January 15"
       ],
       "stream": "internships"
     }
