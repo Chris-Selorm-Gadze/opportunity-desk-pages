@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 193,
-  "updatedAt": "2026-12-15T16:42:31Z",
+  "revision": 194,
+  "updatedAt": "2026-12-16T15:02:31Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-10T14:57:38Z",
+      "checkedAt": "2026-12-16T15:02:31Z",
       "outcome": "success",
-      "summary": "Verified and added a 2027 intercollegiate cash-prize stock pitch competition."
+      "summary": "Added the verified Twilio Voice AI Hackathon with $30,000 in cash prizes."
     },
     {
       "id": "travel",
@@ -26220,6 +26220,45 @@
         "Apply by January 15"
       ],
       "stream": "internships"
+    },
+    {
+      "id": "twilio-voice-ai-hackathon-2027",
+      "title": "Twilio Voice AI Hackathon 2027",
+      "organization": "Twilio",
+      "category": "Hackathons",
+      "levels": [
+        "All levels"
+      ],
+      "tags": [
+        "Cash prizes",
+        "Voice AI",
+        "Audio",
+        "Software engineering",
+        "Remote",
+        "Free entry"
+      ],
+      "url": "https://twilio.devpost.com/",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "summary": "Build a real-time AI voice agent or voice-first character using Twilio voice tools. Submit working access, an open-source code repository, and a short demo video.",
+      "eligibility": "Individuals above the age of majority where they live; teams and organizations can enter. U.S. residents are eligible, subject to the official rules.",
+      "reward": "$30,000 total cash prizes; first place in each of two tracks pays $7,500. No purchase or payment is required to enter.",
+      "value": 5,
+      "effort": 5,
+      "deadlineDate": "2027-01-25",
+      "deadlineAt": "2027-01-26T01:00:00Z",
+      "sourceDeadline": "January 25, 2027 at 5 p.m. Pacific Time.",
+      "confidence": "Exact time",
+      "opensOn": "",
+      "cycle": "2026–2027",
+      "sourceState": "Application",
+      "sourceNote": "Twilio's official Devpost challenge and rules verified December 16. Online competition; registration and submissions are open.",
+      "checkedOn": "2026-12-16",
+      "suggestedTasks": [
+        "Join the hackathon on Devpost",
+        "Choose the voice agent or voice-first character track",
+        "Build and submit a working demo by January 25"
+      ],
+      "stream": "trading"
     }
   ]
 }
