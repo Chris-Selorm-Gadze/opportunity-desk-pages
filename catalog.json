@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 194,
-  "updatedAt": "2026-12-16T15:02:31Z",
+  "revision": 195,
+  "updatedAt": "2026-12-17T15:08:05Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-16T15:02:31Z",
+      "checkedAt": "2026-12-17T15:08:05Z",
       "outcome": "success",
-      "summary": "Added the verified Twilio Voice AI Hackathon with $30,000 in cash prizes."
+      "summary": "Added the verified DeveloperWeek 2027 Hackathon with cash sponsor challenges."
     },
     {
       "id": "travel",
@@ -26257,6 +26257,45 @@
         "Join the hackathon on Devpost",
         "Choose the voice agent or voice-first character track",
         "Build and submit a working demo by January 25"
+      ],
+      "stream": "trading"
+    },
+    {
+      "id": "developerweek-hackathon-2027",
+      "title": "DeveloperWeek 2027 Hackathon",
+      "organization": "DevNetwork",
+      "category": "Hackathons",
+      "levels": [
+        "All levels"
+      ],
+      "tags": [
+        "Cash prizes",
+        "Software engineering",
+        "AI",
+        "Spotify",
+        "Online",
+        "Startup ideas"
+      ],
+      "url": "https://developerweek-2027-hackathon.devpost.com/",
+      "sourceUrl": "https://www.developerweek.com/hackathon/",
+      "summary": "Build a web or mobile app online or in Santa Clara and compete in sponsor challenges, including a Spotify challenge. The event welcomes developers and other contributors, with team formation through Devpost.",
+      "eligibility": "Open to entrants above the legal age of majority where they live, subject to official rules; pre-registration on Devpost and Eventbrite required.",
+      "reward": "Devpost lists $11,000 in cash prizes, including $1,000 cash sponsor challenges; the overall winner receives non-cash awards.",
+      "value": 4,
+      "effort": 4,
+      "deadlineDate": "2027-02-11",
+      "deadlineAt": "2027-02-11T18:00:00Z",
+      "sourceDeadline": "Final project submissions due February 11, 2027 at 10 a.m. Pacific Time.",
+      "confidence": "Exact time",
+      "opensOn": "2027-01-25",
+      "cycle": "2027",
+      "sourceState": "Application",
+      "sourceNote": "Official DeveloperWeek organizer page and linked Devpost registration verified December 17. Online participation is available; hackathon starts January 25.",
+      "checkedOn": "2026-12-17",
+      "suggestedTasks": [
+        "Register on Devpost and Eventbrite",
+        "Review sponsor challenges when released",
+        "Submit an app by February 11"
       ],
       "stream": "trading"
     }
