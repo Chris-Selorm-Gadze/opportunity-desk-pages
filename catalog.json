@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 195,
-  "updatedAt": "2026-12-17T15:08:05Z",
+  "revision": 196,
+  "updatedAt": "2026-12-19T16:43:03Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-15T16:42:31Z",
+      "checkedAt": "2026-12-19T16:43:03Z",
       "outcome": "success",
-      "summary": "Added two verified paid summer 2027 Sony Music internships in New York City and Los Angeles."
+      "summary": "Added Purdue's verified paid 2027 advanced computing internship."
     },
     {
       "id": "spreadsheet",
@@ -26298,6 +26298,45 @@
         "Submit an app by February 11"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "purdue-rcac-ci-xp-internship-2027",
+      "title": "Purdue CI-XP Advanced Computing Internship 2027",
+      "organization": "Purdue University Rosen Center for Advanced Computing",
+      "category": "Internships",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Software development",
+        "AI",
+        "High performance computing",
+        "Travel support",
+        "Summer 2027"
+      ],
+      "url": "https://purdue.ca1.qualtrics.com/jfe/form/SV_bBpgCoQiAt0zNUq",
+      "sourceUrl": "https://www.rcac.purdue.edu/ci-xp/ci-xp-summer-internship-program",
+      "summary": "Eleven-week on-site internship working with Purdue computing staff on projects in software development, AI, data analytics, and high performance computing.",
+      "eligibility": "U.S. citizen, U.S. national, or permanent resident; enrolled in a U.S. undergraduate program and continuing into Fall 2027; available on-site in West Lafayette May 24–August 6, 2027.",
+      "reward": "$680 per week (about $7,480 over 11 weeks), plus travel to and from West Lafayette. Housing support is not stated.",
+      "value": 4,
+      "effort": 4,
+      "deadlineDate": "2027-02-16",
+      "deadlineAt": "",
+      "sourceDeadline": "February 16, 2027; may close earlier if applications are numerous. Time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Purdue Rosen Center page and linked Qualtrics form verified December 19. Apply early because the stated deadline may be shortened.",
+      "checkedOn": "2026-12-19",
+      "suggestedTasks": [
+        "Choose a software, AI, or HPC project interest",
+        "Prepare resume and research statement",
+        "Apply well before February 16"
+      ],
+      "stream": "internships"
     }
   ]
 }
