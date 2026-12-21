@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 196,
-  "updatedAt": "2026-12-19T16:43:03Z",
+  "revision": 197,
+  "updatedAt": "2026-12-21T09:09:07Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-19T16:43:03Z",
+      "checkedAt": "2026-12-21T09:09:07Z",
       "outcome": "success",
-      "summary": "Added Purdue's verified paid 2027 advanced computing internship."
+      "summary": "Added LSU's verified paid 2027 computation and technology REU."
     },
     {
       "id": "spreadsheet",
@@ -26335,6 +26335,46 @@
         "Choose a software, AI, or HPC project interest",
         "Prepare resume and research statement",
         "Apply well before February 16"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "lsu-cct-reu-2027",
+      "title": "LSU Center for Computation and Technology REU 2027",
+      "organization": "Louisiana State University Center for Computation and Technology",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Software engineering",
+        "AI",
+        "Quantum computing",
+        "High performance computing",
+        "Housing",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8323/opportunity/12437",
+      "sourceUrl": "https://reu.cct.lsu.edu/",
+      "summary": "Ten-week computational research program with projects in software engineering, AI, immersive media, quantum computing, and related fields. Students work with LSU faculty and present their research.",
+      "eligibility": "Undergraduate students; citizenship, minimum GPA, and class-year requirements are not stated on the official LSU page. Check the NSF ETAP application for full eligibility.",
+      "reward": "$7,000 stipend, free on-campus housing, and travel allowance.",
+      "value": 5,
+      "effort": 5,
+      "deadlineDate": "2027-02-15",
+      "deadlineAt": "",
+      "sourceDeadline": "February 15, 2027; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official LSU CCT 2027 program page and linked NSF ETAP application verified December 21. Program is in Baton Rouge, May 24–July 31, 2027.",
+      "checkedOn": "2026-12-21",
+      "suggestedTasks": [
+        "Review software engineering or AI mentors",
+        "Prepare transcript and research statement",
+        "Apply by February 15"
       ],
       "stream": "internships"
     }
