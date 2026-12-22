@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 197,
-  "updatedAt": "2026-12-21T09:09:07Z",
+  "revision": 198,
+  "updatedAt": "2026-12-22T15:10:24Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-21T09:09:07Z",
+      "checkedAt": "2026-12-22T15:10:24Z",
       "outcome": "success",
-      "summary": "Added LSU's verified paid 2027 computation and technology REU."
+      "summary": "Added RIT's verified paid 2027 computational sensing and human-centered AI REU."
     },
     {
       "id": "spreadsheet",
@@ -26374,6 +26374,45 @@
       "suggestedTasks": [
         "Review software engineering or AI mentors",
         "Prepare transcript and research statement",
+        "Apply by February 15"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "rit-computational-sensing-ai-reu-2027",
+      "title": "RIT Computational Sensing for Human-Centered AI REU 2027",
+      "organization": "Rochester Institute of Technology",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "AI",
+        "Machine learning",
+        "Human-computer interaction",
+        "Housing",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8322/opportunity/12415",
+      "sourceUrl": "https://www.rit.edu/computing/reu/about",
+      "summary": "Summer undergraduate research in computational sensing and human-centered AI, including work with multimodal human data and machine learning.",
+      "eligibility": "U.S. citizens or permanent residents enrolled in an undergraduate program in Fall 2027; current first-years through seniors may apply.",
+      "reward": "Approximately $6,000 stipend, provided housing, and covered travel to Rochester.",
+      "value": 4,
+      "effort": 4,
+      "deadlineDate": "2027-02-15",
+      "deadlineAt": "",
+      "sourceDeadline": "February 15, 2027; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official RIT program and FAQ pages and linked NSF ETAP application verified December 22. Program begins June 1 and ends July 30, 2027.",
+      "checkedOn": "2026-12-22",
+      "suggestedTasks": [
+        "Review computational sensing research topics",
+        "Prepare resume and research statement",
         "Apply by February 15"
       ],
       "stream": "internships"
