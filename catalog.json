@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 198,
-  "updatedAt": "2026-12-22T15:10:24Z",
+  "revision": 199,
+  "updatedAt": "2026-12-23T15:16:36Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-17T15:08:05Z",
+      "checkedAt": "2026-12-23T15:16:36Z",
       "outcome": "success",
-      "summary": "Added the verified DeveloperWeek 2027 Hackathon with cash sponsor challenges."
+      "summary": "Added Gumshoe Capital's verified $30,000 small-cap stock pitch competition, opening December 28."
     },
     {
       "id": "travel",
@@ -26416,6 +26416,43 @@
         "Apply by February 15"
       ],
       "stream": "internships"
+    },
+    {
+      "id": "gumshoe-small-cap-stock-pitch-2027",
+      "title": "Gumshoe Capital 2027 Small Cap Stock Pitch Competition",
+      "organization": "Gumshoe Capital",
+      "category": "Finance & bounties",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Trading",
+        "Stock pitch",
+        "Cash prize",
+        "2027"
+      ],
+      "url": "https://gumshoecap.com/contest/",
+      "sourceUrl": "https://gumshoecap.com/contest/",
+      "summary": "Submit an individual long or short pitch on a $300 million–$5 billion listed company. Finalists pitch to hedge fund professionals in New York City.",
+      "eligibility": "Undergraduates or people with under two years of full-time work experience; no current hedge fund employees; U.S. work authorization or eligibility through an existing student visa.",
+      "reward": "$30,000 in total cash prizes: $10,000 first, $7,500 second, $5,500 third, $4,000 fourth, and $3,000 fifth; finalists flown to New York City.",
+      "value": 5,
+      "effort": 12,
+      "deadlineDate": "2027-01-31",
+      "deadlineAt": "2027-02-01T04:59:00Z",
+      "sourceDeadline": "January 31, 2027, 11:59 p.m. Eastern Time; submissions accepted starting December 28, 2026.",
+      "confidence": "Exact time",
+      "opensOn": "2026-12-28",
+      "cycle": "2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Gumshoe rules verified December 23, 2026; SEC filing independently confirms Gumshoe Capital LP as a New York hedge fund. Entries are emailed as a PDF. Rules permit Gumshoe to use submissions commercially without additional compensation.",
+      "checkedOn": "2026-12-23",
+      "suggestedTasks": [
+        "Choose an eligible small-cap stock and form a long or short thesis",
+        "Write a cited memo of at most 1,500 words",
+        "Email the PDF and required certifications by January 31"
+      ],
+      "stream": "trading"
     }
   ]
 }
