@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 200,
-  "updatedAt": "2026-12-25T02:00:44Z",
+  "revision": 201,
+  "updatedAt": "2026-12-25T15:01:05Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-23T15:16:36Z",
+      "checkedAt": "2026-12-25T15:01:05Z",
       "outcome": "success",
-      "summary": "Added Gumshoe Capital's verified $30,000 small-cap stock pitch competition, opening December 28."
+      "summary": "Added MIT Battlecode 2027, a verified coding competition with roughly $40,000 in prizes."
     },
     {
       "id": "travel",
@@ -26491,6 +26491,45 @@
         "Apply through NSF ETAP by February 1"
       ],
       "stream": "internships"
+    },
+    {
+      "id": "mit-battlecode-2027",
+      "title": "MIT Battlecode 2027",
+      "organization": "MIT Battlecode",
+      "category": "Hackathons",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Programming",
+        "AI",
+        "Algorithms",
+        "Cash prize",
+        "Remote",
+        "2027"
+      ],
+      "url": "https://play.battlecode.org/",
+      "sourceUrl": "https://battlecode.org/",
+      "summary": "Code an autonomous strategy bot and compete in online tournaments throughout January; qualifying student teams can advance to the MIT final. The first cash-prize sprint accepts bots through January 10.",
+      "eligibility": "Teams of one to four; anyone may enter sprint tournaments, while qualifying and final tournament prizes require every team member to be a full-time student.",
+      "reward": "Approximately $40,000 total prize pool; $500 for each sprint winner and up to $10,000 for the final tournament winner.",
+      "value": 5,
+      "effort": 10,
+      "deadlineDate": "2027-01-10",
+      "deadlineAt": "",
+      "sourceDeadline": "First sprint bot submission deadline: January 10, 2027 at midnight; organizer does not state a timezone. Later tournament deadlines vary.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "January 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official MIT Battlecode 2027 site, rules, schedule, and registration app verified December 25, 2026. Students outside MIT may participate. Registration is open.",
+      "checkedOn": "2026-12-25",
+      "suggestedTasks": [
+        "Register and form a team of up to four",
+        "Build a bot in Java, Python, or C++",
+        "Submit the first sprint bot by January 10"
+      ],
+      "stream": "trading"
     }
   ]
 }
