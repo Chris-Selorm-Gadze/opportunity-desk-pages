@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 199,
-  "updatedAt": "2026-12-23T15:16:36Z",
+  "revision": 200,
+  "updatedAt": "2026-12-25T02:00:44Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-22T15:10:24Z",
+      "checkedAt": "2026-12-25T02:00:44Z",
       "outcome": "success",
-      "summary": "Added RIT's verified paid 2027 computational sensing and human-centered AI REU."
+      "summary": "Added NC State STEPS Center's verified $7,000 Summer 2027 undergraduate research program."
     },
     {
       "id": "spreadsheet",
@@ -26453,6 +26453,44 @@
         "Email the PDF and required certifications by January 31"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "ncsu-steps-reu-2027",
+      "title": "STEPS Summer 2027 Research Experience for Undergraduates",
+      "organization": "NC State University STEPS Center",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Research",
+        "Machine learning",
+        "Sustainability",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/613/opportunity/12273",
+      "sourceUrl": "https://steps-center.org/reu/",
+      "summary": "Ten weeks of mentored research on phosphorus sustainability at a STEPS partner institution. Listed projects include machine learning optimization, geospatial data analysis, and digital tools.",
+      "eligibility": "Current undergraduates who are U.S. citizens or permanent residents and have at least one semester remaining before graduation; computer science majors are welcome.",
+      "reward": "$7,000 stipend, housing at the host institution or a housing stipend at certain sites, and travel to STEPS institutions.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-01",
+      "deadlineAt": "",
+      "sourceDeadline": "Priority deadline February 1, 2027; applications reviewed on a rolling basis afterward until places fill.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official STEPS Center page and linked NSF ETAP application verified December 25, 2026. Research sites and housing arrangements vary by project.",
+      "checkedOn": "2026-12-25",
+      "suggestedTasks": [
+        "Review computational projects and choose a preferred research area",
+        "Prepare a resume and research statement",
+        "Apply through NSF ETAP by February 1"
+      ],
+      "stream": "internships"
     }
   ]
 }
