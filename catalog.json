@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 201,
-  "updatedAt": "2026-12-25T15:01:05Z",
+  "revision": 202,
+  "updatedAt": "2026-12-26T15:13:42Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-25T15:01:05Z",
+      "checkedAt": "2026-12-26T15:13:42Z",
       "outcome": "success",
-      "summary": "Added MIT Battlecode 2027, a verified coding competition with roughly $40,000 in prizes."
+      "summary": "Added MIT Media Lab's Human Touch AI hackathon with $15,000 in prizes and a December 27 deadline."
     },
     {
       "id": "travel",
@@ -26528,6 +26528,44 @@
         "Register and form a team of up to four",
         "Build a bot in Java, Python, or C++",
         "Submit the first sprint bot by January 10"
+      ],
+      "stream": "trading"
+    },
+    {
+      "id": "mit-human-touch-ai-hackathon-2027",
+      "title": "Human Touch AI Software Hackathon 2027",
+      "organization": "MIT Media Lab",
+      "category": "Hackathons",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "AI",
+        "Software",
+        "Cash prize",
+        "Cambridge, MA",
+        "2027"
+      ],
+      "url": "https://humantouch.media.mit.edu/apply/",
+      "sourceUrl": "https://humantouch.media.mit.edu/",
+      "summary": "Build a software prototype that uses AI as a thinking partner at the MIT Media Lab on January 14. Teams compete for overall and specialized cash awards.",
+      "eligibility": "Undergraduate and graduate students, plus U.S.-based graduates from the past three years; in-person participation in Cambridge, Massachusetts.",
+      "reward": "$15,000 total cash prizes: $6,000 first, $4,000 second, $2,000 third, and three $1,000 track awards.",
+      "value": 5,
+      "effort": 5,
+      "deadlineDate": "2026-12-27",
+      "deadlineAt": "",
+      "sourceDeadline": "Sunday, December 27, 2026; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "2027",
+      "sourceState": "Application",
+      "sourceNote": "Official MIT Media Lab program, FAQ, and application page verified December 26, 2026. Application page uses a JavaScript human check; organizer lists aha@media.mit.edu for access if the form will not open.",
+      "checkedOn": "2026-12-26",
+      "suggestedTasks": [
+        "Draft a human-AI collaboration software idea",
+        "Apply through the MIT Media Lab form by December 27",
+        "Plan travel to Cambridge if accepted"
       ],
       "stream": "trading"
     }
