@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 202,
-  "updatedAt": "2026-12-26T15:13:42Z",
+  "revision": 203,
+  "updatedAt": "2026-12-27T15:01:58Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-25T02:00:44Z",
+      "checkedAt": "2026-12-27T15:01:58Z",
       "outcome": "success",
-      "summary": "Added NC State STEPS Center's verified $7,000 Summer 2027 undergraduate research program."
+      "summary": "Added Duke Athena's verified $7,000 edge AI undergraduate research opportunity."
     },
     {
       "id": "spreadsheet",
@@ -26568,6 +26568,44 @@
         "Plan travel to Cambridge if accepted"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "duke-athena-edge-ai-reu-2027",
+      "title": "Athena Edge AI Undergraduate Research 2027",
+      "organization": "Duke University Athena AI Institute",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "AI",
+        "Machine learning",
+        "Edge computing",
+        "Summer 2027"
+      ],
+      "url": "https://duke.qualtrics.com/jfe/form/SV_cVnpPESnpljTovY",
+      "sourceUrl": "https://athena.duke.edu/education-outreach",
+      "summary": "Summer research on AI for devices, with projects in AI chip software, private wearable assistants, digital twins, sensing, and small-device agents at partner labs.",
+      "eligibility": "Undergraduate STEM majors in good academic standing who are U.S. citizens or permanent residents; individual projects target sophomores through seniors.",
+      "reward": "$7,000 stipend; students arrange their own housing with guidance from host labs.",
+      "value": 5,
+      "effort": 6,
+      "deadlineDate": "2027-01-22",
+      "deadlineAt": "",
+      "sourceDeadline": "January 22, 2027; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Duke Athena page and its redirected Duke Qualtrics application verified December 27, 2026. Project locations and dates vary by host lab.",
+      "checkedOn": "2026-12-27",
+      "suggestedTasks": [
+        "Review the five listed edge AI projects",
+        "Prepare a resume and research statement",
+        "Apply through Duke's form by January 22"
+      ],
+      "stream": "internships"
     }
   ]
 }
