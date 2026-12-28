@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 203,
-  "updatedAt": "2026-12-27T15:01:58Z",
+  "revision": 204,
+  "updatedAt": "2026-12-28T15:11:01Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-27T15:01:58Z",
+      "checkedAt": "2026-12-28T15:11:01Z",
       "outcome": "success",
-      "summary": "Added Duke Athena's verified $7,000 edge AI undergraduate research opportunity."
+      "summary": "Added Cleveland State's verified $6,000 rehabilitation engineering REU."
     },
     {
       "id": "spreadsheet",
@@ -26604,6 +26604,44 @@
         "Review the five listed edge AI projects",
         "Prepare a resume and research statement",
         "Apply through Duke's form by January 22"
+      ],
+      "stream": "internships"
+    },
+    {
+      "id": "cleveland-state-rehabilitation-engineering-reu-2027",
+      "title": "RE@CSU Rehabilitation Engineering REU 2027",
+      "organization": "Cleveland State University",
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Paid",
+        "Research",
+        "Accessibility",
+        "Engineering",
+        "Summer 2027"
+      ],
+      "url": "https://csuengineering.formstack.com/forms/reu_application",
+      "sourceUrl": "https://engineering.csuohio.edu/recsu/application-information",
+      "summary": "Spend ten weeks researching assistive and rehabilitation technology with engineering faculty, clinicians, and people with disabilities in Cleveland.",
+      "eligibility": "U.S. citizens or permanent residents enrolled as undergraduates in fall 2026; computer science, engineering, math, and science majors are welcome.",
+      "reward": "$6,000 stipend, free campus housing and meal plan, travel assistance, and possible conference travel support.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-15",
+      "deadlineAt": "",
+      "sourceDeadline": "February 15, 2027; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official Cleveland State program, FAQ, and linked Formstack application verified December 28, 2026. Applicants submit a resume, unofficial transcript, statements, and two references.",
+      "checkedOn": "2026-12-28",
+      "suggestedTasks": [
+        "Review rehabilitation engineering research projects",
+        "Prepare resume, statement, and two references",
+        "Apply by February 15"
       ],
       "stream": "internships"
     }
