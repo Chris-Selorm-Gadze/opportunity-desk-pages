@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 204,
-  "updatedAt": "2026-12-28T15:11:01Z",
+  "revision": 205,
+  "updatedAt": "2026-12-29T17:53:06Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-26T15:13:42Z",
+      "checkedAt": "2026-12-29T17:53:06Z",
       "outcome": "success",
-      "summary": "Added MIT Media Lab's Human Touch AI hackathon with $15,000 in prizes and a December 27 deadline."
+      "summary": "Added PennApps XXVII, a free 2027 hackathon with $25,000 in prizes."
     },
     {
       "id": "travel",
@@ -26644,6 +26644,45 @@
         "Apply by February 15"
       ],
       "stream": "internships"
+    },
+    {
+      "id": "pennapps-xxvii-2027",
+      "title": "PennApps XXVII 2027",
+      "organization": "PennApps, University of Pennsylvania",
+      "category": "Hackathons",
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Hackathon",
+        "AI",
+        "Fintech",
+        "Entertainment",
+        "Cash prize",
+        "February 2027"
+      ],
+      "url": "https://pennapps.com/login",
+      "sourceUrl": "https://pennapps.com/",
+      "summary": "A free 36-hour collegiate hackathon in Philadelphia with tracks including entertainment, edge AI, and fintech. Students can apply individually or with a team.",
+      "eligibility": "High school, undergraduate, and graduate students of any major; attend in person February 5–7, 2027.",
+      "reward": "$25,000 in prizes; free admission, meals, refreshments, and swag.",
+      "value": 4,
+      "effort": 5,
+      "deadlineDate": "2027-01-06",
+      "deadlineAt": "",
+      "sourceDeadline": "Regular applications close January 6, 2027; time and timezone not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "February 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official PennApps XXVII event and linked login/application page verified December 29, 2026. Prize distribution and travel support are not stated.",
+      "checkedOn": "2026-12-29",
+      "suggestedTasks": [
+        "Choose an entertainment, edge AI, or fintech project idea",
+        "Apply through PennApps by January 6",
+        "Plan travel to Philadelphia if accepted"
+      ],
+      "stream": "trading"
     }
   ]
 }
