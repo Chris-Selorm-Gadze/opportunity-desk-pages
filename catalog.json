@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 205,
-  "updatedAt": "2026-12-29T17:53:06Z",
+  "revision": 206,
+  "updatedAt": "2026-12-30T15:06:34Z",
   "streams": [
     {
       "id": "internships",
@@ -20,9 +20,9 @@
     {
       "id": "trading",
       "label": "Trading & finance",
-      "checkedAt": "2026-12-29T17:53:06Z",
+      "checkedAt": "2026-12-30T15:06:34Z",
       "outcome": "success",
-      "summary": "Added PennApps XXVII, a free 2027 hackathon with $25,000 in prizes."
+      "summary": "Added KGI's verified 2027 life sciences startup competition and mentorship program."
     },
     {
       "id": "travel",
@@ -26681,6 +26681,45 @@
         "Choose an entertainment, edge AI, or fintech project idea",
         "Apply through PennApps by January 6",
         "Plan travel to Philadelphia if accepted"
+      ],
+      "stream": "trading"
+    },
+    {
+      "id": "kgi-catalyst-life-sciences-2027",
+      "title": "KGI Catalyst for the Life Sciences 2027",
+      "organization": "Keck Graduate Institute",
+      "category": "Startup competitions",
+      "levels": [
+        "All levels"
+      ],
+      "tags": [
+        "Startup",
+        "AI",
+        "Healthtech",
+        "Pitch",
+        "Prize packages",
+        "2027"
+      ],
+      "url": "https://kgi.kualihub.com/app/6b1067c3f203ce02717e33ff/start",
+      "sourceUrl": "https://www.kgi.edu/catalyst-for-the-life-sciences/",
+      "summary": "Develop a biotech, medtech, or healthtech venture through workshops and mentorship, then pitch at the Sunstone Life Sciences Launchpad. Student teams may enter the early-stage Catalyst track.",
+      "eligibility": "Open to anyone with a biotech, medtech, or healthtech venture idea; early-stage student teams may enter the Catalyst track.",
+      "reward": "$815,000 in estimated prize packages across two tracks, including cash and in-kind support; individual cash awards not stated.",
+      "value": 4,
+      "effort": 7,
+      "deadlineDate": "2027-02-28",
+      "deadlineAt": "",
+      "sourceDeadline": "Priority deadline January 31, 2027; final deadline February 28, 2027; times not stated.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "2027",
+      "sourceState": "Application",
+      "sourceNote": "Official KGI program and linked KGI Kuali application verified December 30, 2026. The $815,000 figure includes noncash support across both tracks; a separate potential equity investment is restricted to qualifying Claremont-affiliated Capital Track teams.",
+      "checkedOn": "2026-12-30",
+      "suggestedTasks": [
+        "Outline a healthtech AI or medtech idea",
+        "Submit the concept by the January 31 priority date",
+        "Prepare a short pitch for the Catalyst track"
       ],
       "stream": "trading"
     }
