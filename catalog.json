@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 206,
-  "updatedAt": "2026-12-30T15:06:34Z",
+  "revision": 207,
+  "updatedAt": "2026-12-31T15:01:17Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-28T15:11:01Z",
+      "checkedAt": "2026-12-31T15:01:17Z",
       "outcome": "success",
-      "summary": "Added Cleveland State's verified $6,000 rehabilitation engineering REU."
+      "summary": "Added the verified $6,400/month MATS Summer 2027 AI safety research fellowship."
     },
     {
       "id": "spreadsheet",
@@ -26722,6 +26722,46 @@
         "Prepare a short pitch for the Catalyst track"
       ],
       "stream": "trading"
+    },
+    {
+      "id": "mats-ai-safety-research-summer-2027",
+      "title": "MATS Summer 2027 AI Safety Research Fellowship",
+      "organization": "Machine Learning Alignment and Theory Scholars",
+      "category": "Research programs",
+      "levels": [
+        "Advanced"
+      ],
+      "tags": [
+        "Paid",
+        "AI",
+        "Machine learning",
+        "Research",
+        "Housing",
+        "Travel",
+        "Summer 2027"
+      ],
+      "url": "https://portal.matsprogram.org/apply/summer-2027",
+      "sourceUrl": "https://www.matsprogram.org/apply",
+      "summary": "Join a summer AI safety research stream in Berkeley or London. Empirical, theory, and systems security tracks include UC Berkeley CHAI's work on human preferences and reward models.",
+      "eligibility": "Applicants from varied academic and professional backgrounds, including undergraduate computer science students; technical excellence and research interest are important. International applicants are welcome, with visa support when needed.",
+      "reward": "$6,400 monthly stipend, free housing, covered travel, and research/compute support.",
+      "value": 5,
+      "effort": 9,
+      "deadlineDate": "2027-01-10",
+      "deadlineAt": "",
+      "sourceDeadline": "Stage 1 general application closes January 10, 2027, Anywhere on Earth.",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "sourceNote": "Official MATS Summer 2027 application and UC Berkeley CHAI 2027 internship pages verified December 31, 2026. Applicants interested in CHAI select Empirical and/or Theory tracks; specific streams are chosen later.",
+      "checkedOn": "2026-12-31",
+      "suggestedTasks": [
+        "Review Empirical, Theory, and Systems Security tracks",
+        "Draft three short application responses",
+        "Submit the Stage 1 application by January 10"
+      ],
+      "stream": "internships"
     }
   ]
 }
