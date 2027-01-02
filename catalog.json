@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 207,
-  "updatedAt": "2026-12-31T15:01:17Z",
+  "revision": 208,
+  "updatedAt": "2027-01-02T15:04:33Z",
   "streams": [
     {
       "id": "internships",
       "label": "Internships",
-      "checkedAt": "2026-12-31T15:01:17Z",
+      "checkedAt": "2027-01-02T15:04:33Z",
       "outcome": "success",
-      "summary": "Added the verified $6,400/month MATS Summer 2027 AI safety research fellowship."
+      "summary": "Added two verified paid 2027 REUs in autonomous drones and machine learning for physics."
     },
     {
       "id": "spreadsheet",
@@ -26762,6 +26762,88 @@
         "Submit the Stage 1 application by January 10"
       ],
       "stream": "internships"
+    },
+    {
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "deadlineAt": "",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "checkedOn": "2027-01-02",
+      "stream": "internships",
+      "id": "tamucc-applied-computing-uas-reu-2027",
+      "title": "Texas A&M–Corpus Christi Applied Computing in UAS REU 2027",
+      "organization": "Texas A&M University–Corpus Christi",
+      "tags": [
+        "Paid",
+        "Computer science",
+        "Software engineering",
+        "Robotics",
+        "Research",
+        "Housing",
+        "Travel",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8400/opportunity/12384/",
+      "sourceUrl": "https://www.tamucc.edu/engineering/research/csreu/application.php",
+      "summary": "Spend ten weeks developing secure autonomous drone technology and software to collect and analyze coastal environmental data with a faculty mentor.",
+      "eligibility": "U.S. citizens or permanent residents majoring in computer science, computer engineering, or a related field; GPA at least 3.0; sophomore, junior, or senior; graduation no earlier than December 2027.",
+      "reward": "$7,000 stipend ($700 per week), furnished housing or housing allowance, meal allowance, and travel allowance.",
+      "value": 5,
+      "effort": 7,
+      "deadlineDate": "2027-02-19",
+      "sourceDeadline": "February 19, 2027; time and timezone not stated.",
+      "sourceNote": "Official Texas A&M–Corpus Christi application and program pages verified January 2, 2027. Apply through the NSF ETAP link on the university page.",
+      "suggestedTasks": [
+        "Write a statement about software and autonomous systems research",
+        "Request two faculty references",
+        "Submit the NSF ETAP application by February 19"
+      ]
+    },
+    {
+      "category": "Research programs",
+      "levels": [
+        "Undergraduate"
+      ],
+      "deadlineAt": "",
+      "confidence": "Date only",
+      "opensOn": "",
+      "cycle": "Summer 2027",
+      "sourceState": "Application",
+      "checkedOn": "2027-01-02",
+      "stream": "internships",
+      "id": "washu-ai-modern-physics-reu-2027",
+      "title": "WashU AI in Modern Physics Research REU 2027",
+      "organization": "Washington University in St. Louis",
+      "tags": [
+        "Paid",
+        "AI",
+        "Machine learning",
+        "PyTorch",
+        "Research",
+        "Housing",
+        "Travel",
+        "Summer 2027"
+      ],
+      "url": "https://etap.nsf.gov/award/8418/opportunity/11807",
+      "sourceUrl": "https://physics.washu.edu/reu",
+      "summary": "Join a ten-week research program applying AI and machine learning to physics problems, beginning with a PyTorch bootcamp and ending with a research symposium.",
+      "eligibility": "U.S. citizens or permanent residents enrolled as undergraduates in any STEM field; prior machine learning experience is not required.",
+      "reward": "$7,000 stipend ($700 per week), housing, and covered travel expenses.",
+      "value": 4,
+      "effort": 6,
+      "deadlineDate": "2027-02-15",
+      "sourceDeadline": "February 15, 2027; time and timezone not stated.",
+      "sourceNote": "Official WashU Physics 2027 REU page and linked NSF ETAP application verified January 2, 2027.",
+      "suggestedTasks": [
+        "Prepare a personal statement linking CS skills to AI research",
+        "Gather transcript and one reference",
+        "Apply by February 15"
+      ]
     }
   ]
 }
